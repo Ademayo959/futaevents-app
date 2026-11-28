@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200..800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #121212;
+  --color-volt: #e2f55c;
+  --color-grape: #5b3df5;
+  --color-iris: #8b73ff;
+  --color-tangerine: #ff8a3d;
+  --color-lilac: #d9d2ff;
+  --color-peach: #ffd9bd;
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: #fff;
+  color: var(--color-ink);
+}
