@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || "https://futaevents.com";
+const BASE_URL = "https://futaevents.vercel.app";
+const OG_IMAGE = `${BASE_URL}/link-preview.png`;
 
 export const metadata: Metadata = {
   title: "futaevents — Every Event. Every Corner of FUTA.",
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     siteName: "futaevents",
     images: [
       {
-        url: "/link-preview.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
         alt: "futaevents — Every Event. Every Corner of FUTA.",
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
     title: "futaevents — Every Event. Every Corner of FUTA.",
     description:
       "One platform to discover, follow, and attend every event happening on your campus. Never be the last to hear about an event.",
-    images: ["/link-preview.png"],
+    images: [OG_IMAGE],
   },
 };
 
